@@ -1,0 +1,25 @@
+_data/navigation.yml
+  s_85b05cc65f57a6::t_07dbc563dc9f1b 8,10
+_pages/cv.md
+  s_85b05cc65f57a6::t_60ffd5dddce86f 13-14,19-20,23-24,28-40,43-44,48,59,63-64,68-72
+_pages/about.md
+  s_85b05cc65f57a6::t_040626790e3f77 11,13,15-18,20-26
+_config.yml
+  s_85b05cc65f57a6::t_15b303236fa4a2 27-29,61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "c6583ed9e6dde82abb6e8981327447493ee5492e",
+  "prompts": {},
+  "sessions": {
+    "s_85b05cc65f57a6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e4c00abf-14d5-458f-89a1-eebe72a6c41a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "jsidik <jsidik@paloaltonetworks.com>"
+    }
+  }
+}
