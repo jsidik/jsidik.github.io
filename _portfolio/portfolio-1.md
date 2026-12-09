@@ -1,6 +1,6 @@
 ---
 title: "AI-Powered Surgical Instrument Counting System (ECS 193 Senior Design)"
-excerpt: "End-to-end ML system for OR instrument counting — PyTorch, Swift, REST APIs<br/><img src='/images/500x300.png'>"
+excerpt: "End-to-end ML system for OR instrument counting — PyTorch, Swift, REST APIs"
 collection: portfolio
 ---
 

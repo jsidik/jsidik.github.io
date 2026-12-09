@@ -1,6 +1,6 @@
 ---
 title: "Multi-Modal LLM Benchmarking Framework"
-excerpt: "Vision-language model fine-tuning and evaluation — InstructBLIP, CLIP, Transformers<br/><img src='/images/500x300.png'>"
+excerpt: "Vision-language model fine-tuning and evaluation — InstructBLIP, CLIP, Transformers"
 collection: portfolio
 ---
 

@@ -24,9 +24,9 @@ author:
   avatar           : "profile.png"
   name             : "Julian Sidik"
   pronouns         :  
-  bio              : "M.S. in Computer Science @ Georgia Tech. Interested in ML, health informatics, and software systems."
-  location         : "Sunnyvale, CA"
-  employer         : "Georgia Institute of Technology"
+  bio              : "AI/ML Software Engineer @ Palo Alto Networks. LLM security, ML systems, backend."
+  location         : "Santa Clara, CA"
+  employer         : "Palo Alto Networks"
   uri              : "https://github.com/jsidik"
   email            : "julianksidik@gmail.com"
 
@@ -58,7 +58,7 @@ author:
   keybase          : 
   instagram        : 
   lastfm           : 
-  linkedin         : 
+  linkedin         : "jsidik"
   mastodon         : 
   medium           : 
   pinterest        : 
