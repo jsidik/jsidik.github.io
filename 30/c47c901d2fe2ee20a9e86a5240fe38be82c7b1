@@ -1,0 +1,19 @@
+_pages/cv.md
+  s_85b05cc65f57a6::t_39afb5116c0fe8 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "30c47c901d2fe2ee20a9e86a5240fe38be82c7b1",
+  "prompts": {},
+  "sessions": {
+    "s_85b05cc65f57a6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e4c00abf-14d5-458f-89a1-eebe72a6c41a",
+        "model": "unknown"
+      },
+      "human_author": "jsidik <jsidik@paloaltonetworks.com>"
+    }
+  }
+}
