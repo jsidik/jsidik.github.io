@@ -28,7 +28,7 @@ Experience
 **AI/ML Software Engineer** — 2026 – Present  
 *Palo Alto Networks, Prisma AIRS* — Santa Clara, CA  
 • Fine-tune transformer-based LLM safeguard models in PyTorch using supervised fine-tuning (SFT) to detect prompt injection, jailbreak, and toxic content, improving detection recall by 12% while holding production false-positive rate thresholds  
-• Serve classifiers as containerized inference services on Kubernetes (Triton, vLLM), handling 200+ requests/second in production, millions of scans per day  
+• Serve classifiers as containerized inference services on Kubernetes (Triton, vLLM) within a scan API handling ~250 requests/second on average (500+ peak), 20M+ scans/day, with 100% data-plane availability  
 • Build adversarial training data pipelines with attack taxonomy classification, synthetic data generation, and automated labeling over curated attack datasets  
 • Develop customer-facing REST APIs and backend microservices in Go for security scanning, policy configuration, and threat reporting, improving API reliability, request validation, error handling, and automated test coverage across distributed services
 
